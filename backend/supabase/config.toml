@@ -1,0 +1,15 @@
+# Artèa: impostazioni delle Edge Functions.
+# Verify JWT disattivato per tutte, come confermato dal proprietario.
+project_id = "artea-backend"
+
+[functions.ask_question]
+verify_jwt = false
+
+[functions.generate_description]
+verify_jwt = false
+
+[functions.save_description]
+verify_jwt = false
+
+[functions.get_questions]
+verify_jwt = false

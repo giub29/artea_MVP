@@ -1,0 +1,41 @@
+# Flutter e Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Android
+.gradle/
+.cxx/
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema operativo
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Credenziali e configurazioni riservate
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+API-KEY.txt
+
+# Supabase
+.supabase/
+**/supabase/.temp/
+
+# File compressi
+*.zip
